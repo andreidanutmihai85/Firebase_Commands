@@ -1,4 +1,7 @@
 https://administrator-blocuri.firebaseapp.com
+npm install -g npm
+npm install -g firebase-tools
+
 firebase login
 
 
@@ -12,6 +15,7 @@ file index already exist Overwrite - NO
 
 
 firebase deploy
+
 
 
 
