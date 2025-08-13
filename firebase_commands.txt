@@ -1,0 +1,18 @@
+https://administrator-blocuri.firebaseapp.com
+firebase login
+
+
+firebase init
+Y
+with github - space si enter
+pubic directory se pune .
+sigle page yes
+github no
+file index already exist Overwrite - NO
+
+
+firebase deploy
+
+
+
+Pentru schimbare proiect: firebase use --add
