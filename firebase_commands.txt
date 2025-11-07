@@ -16,7 +16,6 @@ file index already exist Overwrite - NO
 
 firebase deploy
 
-
-
-
 Pentru schimbare proiect: firebase use --add
+
+Install Vite: npm install tailwindcss @tailwindcss/vite
